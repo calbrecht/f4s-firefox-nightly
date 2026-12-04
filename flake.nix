@@ -3,7 +3,7 @@
 
   inputs = {
     mozilla-firefox = {
-      url = "github:mozilla-firefox/firefox/8f4b9076fe39f7221b95c126cefa95bef4f5c7a4";
+      url = "github:mozilla-firefox/firefox/04739ed73236cc66af22c18efbf8451012af2241";
       flake = false;
     };
     nss-dev = {
@@ -18,7 +18,7 @@
 
   outputs = { self, nixpkgs, mozilla-firefox, nss-dev, nspr-dev }:
     let
-      ffversion = "163.0a1-20261202215139";
+      ffversion = "164.0a1-20261203190730";
 
       system = "x86_64-linux";
 
