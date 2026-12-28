@@ -3,17 +3,17 @@
     "mozilla-firefox": {
       "flake": false,
       "locked": {
-        "lastModified": 1798391095,
-        "narHash": "sha256-Yo4jKkQJmSPidH5DggADKdxFBJHfQOSt6iatAsVEIXk=",
+        "lastModified": 1798443920,
+        "narHash": "sha256-BeVz3Qk8zvv26fpPppJocDfXXU+DEoxdLbr2qTdg3Ao=",
         "owner": "mozilla-firefox",
         "repo": "firefox",
-        "rev": "852474798f107a0988f211a7efe068a092cecf21",
+        "rev": "a9c532d999637e648da4022831fbab9105980cc1",
         "type": "github"
       },
       "original": {
         "owner": "mozilla-firefox",
         "repo": "firefox",
-        "rev": "852474798f107a0988f211a7efe068a092cecf21",
+        "rev": "a9c532d999637e648da4022831fbab9105980cc1",
         "type": "github"
       }
     },
